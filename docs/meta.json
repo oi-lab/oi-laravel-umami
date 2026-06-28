@@ -1,0 +1,7 @@
+{
+    "type": "package",
+    "name": "oi-lab/oi-laravel-umami",
+    "title": "OI Laravel Umami",
+    "description": "Umami analytics integration for Laravel with typed spatie/laravel-data DTOs.",
+    "order": 40
+}
