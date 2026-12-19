@@ -3,7 +3,6 @@
 namespace OiLab\OiLaravelUmami;
 
 use Illuminate\Support\ServiceProvider;
-use OiLab\OiLaravelUmami\Console\Commands\InstallAiSkillCommand;
 
 class OiLaravelUmamiServiceProvider extends ServiceProvider
 {
@@ -34,10 +33,6 @@ class OiLaravelUmamiServiceProvider extends ServiceProvider
     public function boot(): void
     {
         if ($this->app->runningInConsole()) {
-            $this->commands([
-                InstallAiSkillCommand::class,
-            ]);
-
             $this->publishes([
                 __DIR__.'/../config/oi-laravel-umami.php' => config_path('oi-laravel-umami.php'),
             ], 'oi-laravel-umami-config');

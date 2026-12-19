@@ -47,6 +47,17 @@
             "aliases": {
                 "Umami": "OiLab\\OiLaravelUmami\\Facades\\Umami"
             }
+        },
+        "oi-lab": {
+            "skills": [
+                {
+                    "name": "oilab-laravel-umami",
+                    "description": "Laravel wrapper for the Umami analytics REST API returning typed spatie/laravel-data DTOs.",
+                    "path": "resources/stubs/ai-skill.md",
+                    "rules": "resources/stubs/claude-rules.md",
+                    "section": "oi-lab/oi-laravel-umami rules"
+                }
+            ]
         }
     },
     "scripts": {

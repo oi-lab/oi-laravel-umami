@@ -86,4 +86,4 @@ To emit TS interfaces, add `'OiLab\\OiLaravelUmami\\Data'` to `data_namespaces` 
 - Reporting methods are cached; pass `fresh: true` to refresh.
 - Resolve the client via the container/facade so config-driven auth and caching apply.
 - After changing the package, update `resources/stubs/ai-skill.md` and run
-  `composer sync-ai-skills` (or `php artisan oi:install-ai-skill` in a host app).
+  `composer sync-ai-skills` (or `php artisan oi:skills oilab-laravel-umami --project` in a host app).

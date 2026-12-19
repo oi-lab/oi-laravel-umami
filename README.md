@@ -121,8 +121,11 @@ composer test
 Install the bundled skill into your app:
 
 ```bash
-php artisan oi:install-ai-skill
+php artisan oi:skills oilab-laravel-umami --project
 ```
+
+`oi:skills` comes from `oi-lab/oi-laravel-development`, which discovers the skill of
+every installed oi-lab package.
 
 This copies `oilab-laravel-umami` into your `.claude/` and `.junie/` skill directories and
 updates your root `CLAUDE.md`.
